@@ -1,0 +1,1 @@
+# rariru.sh
